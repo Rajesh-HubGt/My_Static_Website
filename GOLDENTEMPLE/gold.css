@@ -1,0 +1,42 @@
+.Detailed-view-container {
+    background-image: url('https://d1tgh8fmlzexmh.cloudfront.net/ccbp-static-website/seabg.png');
+    background-size: cover;
+    width: 60vw;
+    padding: 2px;
+}
+
+.Detailed-view-continer-heading {
+    color: white;
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.Detailed-view-continer-card {
+    background-color: white;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin: 25px;
+}
+
+.Detailed-view-card-text-continer {
+    padding: 16px;
+}
+
+.Detailed-view-card-heading {
+    color: #0f0e46;
+    font-family: "Roboto";
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.Detailed-view-card-paragraph {
+    color: #6c6b70;
+    font-family: "Roboto";
+    font-size: 13px;
+}
+
+.Detailed-view-card-unorderlist {
+    color: #6c6b70;
+}
