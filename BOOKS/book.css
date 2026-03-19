@@ -1,0 +1,113 @@
+.Book-strome-continer {
+    background-color: #0f0e0e;
+    background-size: cover;
+    padding: 20px;
+}
+
+.Book-strome-heading {
+    font-family: "Bree Serif";
+    font-size: 40px;
+    color: #ffffff;
+}
+
+.Book-strome-card {
+    background-color: #e6f6ff;
+    background-size: cover;
+    border-radius: 10px;
+}
+
+.Book-strome-card-img {
+    height: 50vh;
+    width: 40vw;
+}
+
+.Book-strome-card-Details {
+    padding: 20px;
+}
+
+.Book-strome-card-name {
+    font-family: "bree serif";
+    color: #183b56;
+    font-size: 20px;
+
+}
+
+.Book-strome-card-prg1 {
+    font-family: "Roboto";
+    color: #06070d;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.Book-strome-card-prg2 {
+    font-family: "Roboto";
+    color: #183b56;
+    font-size: 12px;
+}
+
+.Rcommended-books {
+    margin: 20px;
+}
+
+.Rcommended-books-img {
+    height: 30vh;
+    width: 20vw;
+    margin: 10px;
+}
+
+.Rcommended-books-Details {
+    padding: 10px;
+}
+
+.Rcommended-books-name {
+    font-family: "bree serif";
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.Rcommended-books-prg1 {
+    font-family: "Roboto";
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.wings-of-fire-continer {
+    background-color: #1b1b1b;
+    background-size: cover;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+
+.wings-of-fire-img {
+    height: 50vh;
+    width: 50vw;
+}
+
+.wings-of-fire-name {
+    font-family: "bree serif";
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.wings-of-fire-prg1 {
+    font-family: "Roboto";
+    color: #9aa5b1;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.wings-of-fire-prg2 {
+    font-family: "Roboto";
+    color: #e4e7eb;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.button {
+    background-color: yellow;
+    color: #06070d;
+    border-width: 0px;
+}
